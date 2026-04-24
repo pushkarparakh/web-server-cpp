@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebServerCpp — It Works!</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            display: flex; align-items: center; justify-content: center;
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+        .card {
+            text-align: center;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 48px 64px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+        }
+        h1 { font-size: 2rem; margin-bottom: 0.5rem; color: #38bdf8; }
+        p  { color: #94a3b8; line-height: 1.6; }
+        .badge {
+            display: inline-block; margin-top: 24px; padding: 6px 16px;
+            background: #22c55e22; color: #4ade80;
+            border: 1px solid #22c55e44; border-radius: 999px;
+            font-size: 0.85rem; font-weight: 600;
+        }
+        .meta { margin-top: 16px; font-size: 0.8rem; color: #64748b; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>WebServerCpp</h1>
+        <p>A high-performance, event-driven HTTP server<br>built from scratch in <strong>C++17</strong>.</p>
+        <div class="badge">✓ Serving successfully</div>
+        <div class="meta">
+            epoll reactor &bull; thread pool &bull; non-blocking I/O
+        </div>
+    </div>
+</body>
+</html>
